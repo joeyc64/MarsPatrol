@@ -16,3 +16,13 @@ I used VICE with the 50Hz PAL emulation - I never played this version on a real 
 <sub>(June 2024)</sub>
 
 <img src="Mars%20Patrol%202.png" alt="Base" width="300" /> <img src="Mars%20Patrol%203.png" alt="Mountains" width="300" /> <img src="Mars%20Patrol%204.png" alt="City" width="300" />
+
+## Mars Patrol Ultimate
+
+In 2026 I let Claude Code (Opus 5.6) loose on my Mars Patrol sources and prompted my way, bit by bit, through everything that was still missing: sound and music modelled on the original Moon Patrol, the slopes, and yes, the rolling boulders I couldn't implement in 2024. It never got tired, always paid attention and just did it.
+
+So here is the Ultimate version: polished, extensively play-tested and with many features I didn't get done in 2024. In my opinion it's the best Moon Patrol clone for the C64 out there!
+
+**Check it out on [itch.io](https://lunaticlab.itch.io/mars-patrol)** and have fun!
+
+<sub>(December 2026)</sub>
