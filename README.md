@@ -1,5 +1,5 @@
 ## Mars Patrol
-
+**New: [Mars Patrol Ultimate (2026)](https://lunaticlab.itch.io/mars-patrol)** - with sound, slopes and rolling boulders. Story at the end of this page.
 <img src="Mars%20Patrol%201.png" alt="Titel" width="300" />
 
 Back in 1985 I wanted to convert my favorite arcade game to my beloved C64. The Atari version was rubbish, this could be done better!  
